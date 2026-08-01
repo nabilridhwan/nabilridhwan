@@ -1,11 +1,8 @@
 <h2> Hi, I'm Nabil Ridhwan! ( ๑>ᴗ<๑ )</h2>
     
-I'm a student at [Singapore Polytechnic](https://www.sp.edu.sg/) taking a Diploma in Information Technology. I love tinkering with shiny new web technologies to create solutions and simplify lives.
+I'm pursuing a BSc in Computer Science at [Singapore Management University](https://www.smu.edu.sg/). I love tinkering with shiny new web technologies to create solutions and simplify lives.
     
 ![codewars](https://www.codewars.com/users/nabilridhwan/badges/small)&nbsp;
-    
-### 🤔📖 I am currently learning...
-Data Science & Machine Learning
 
 ### ⚒️ Tech Stack
 ![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
@@ -22,12 +19,3 @@ Data Science & Machine Learning
 ![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
 ![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
 ![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker&logoColor=007ACC)&nbsp;
-
-    
-### 📊 Statistics
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nabilridhwan&theme=codeSTACKr&layout=compact&hide=css,html,scss" alt="Language Statistics"/>
-
-### 📫 Reach me :)
-
-<a href="mailto:nabridhwan@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" /></a> &nbsp;
-<a href="https://instagram.com/nabilridhwn"><img src="https://img.shields.io/badge/-@nabilridhwn-E4405F?style=flat&logo=Instagram&logoColor=white"/></a> &nbsp;
