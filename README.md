@@ -1,7 +1,13 @@
 <h2> Hi, I'm Nabil Ridhwan! ( ๑>ᴗ<๑ )</h2>
     
 I'm pursuing a BSc in Computer Science at [Singapore Management University](https://www.smu.edu.sg/). I love tinkering with shiny new web technologies to create solutions and simplify lives.
-    
+
+### 🎧 I'm currently listening to...
+![Currently Listening track](https://track.nabilridhwan.com/?image=true)&nbsp;
+
+<sub>Powered by Last.fm. Image generated from `track.nabilridhwan.com`. Refresh the page to see it change!</sub>
+
+### Codewars
 ![codewars](https://www.codewars.com/users/nabilridhwan/badges/small)&nbsp;
 
 ### ⚒️ Tech Stack
