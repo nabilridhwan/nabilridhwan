@@ -1,11 +1,12 @@
-<h2> Hi, I'm Nabil Ridhwan! ( ๑>ᴗ<๑ )</h2>
-    
-I'm pursuing a BSc in Computer Science at [Singapore Management University](https://www.smu.edu.sg/). I love tinkering with shiny new web technologies to create solutions and simplify lives.
+### Hi! I'm Nabil Ridhwan
+I'm currently pursuing a BSc in Computer Science at [Singapore Management University](https://www.smu.edu.sg/)
 
-### 🎧 I'm currently listening to...
-![Currently Listening track](https://track.nabilridhwan.com/?image=true)&nbsp;
+##### 🎧 I'm currently listening to...
+<img src="https://track.nabridhwan.workers.dev/?image=true&theme=cyberpunk" />
 
-<sub>Powered by Last.fm. Image generated from `track.nabilridhwan.com`. Refresh the page to see it change!</sub>
+<sub>Image generated from `track.nabilridhwan.com`.<br/>Refresh the page to see it change!<br/>Built by me ([Repo Link](https://github.com/nabilridhwan/track)). You can deploy in on your own too~~</sub>
+
+<!-- 
 
 ### Codewars
 ![codewars](https://www.codewars.com/users/nabilridhwan/badges/small)&nbsp;
@@ -25,3 +26,4 @@ I'm pursuing a BSc in Computer Science at [Singapore Management University](http
 ![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
 ![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
 ![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker&logoColor=007ACC)&nbsp;
+ -->
