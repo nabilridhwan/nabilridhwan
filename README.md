@@ -1,10 +1,18 @@
-### Hi! I'm Nabil Ridhwan
-I'm currently pursuing a BSc in Computer Science at [Singapore Management University](https://www.smu.edu.sg/)
+![](./github-banner.jpg)
 
-##### 🎧 I'm currently listening to...
-<img src="https://track.nabridhwan.workers.dev/?image=true&theme=cyberpunk" />
+<p align='center'>
+Pursuing a BSc in Computer Science at <a href='https://www.smu.edu.sg/'>Singapore Management University</a>
+</p>
 
-<sub>Image generated from `track.nabilridhwan.com`.<br/>Refresh the page to see it change!<br/>Built by me ([Repo Link](https://github.com/nabilridhwan/track)). You can deploy in on your own too~~</sub>
+<h3 align='center'>I'm currently listening to...</h3>
+
+<p align='center'>
+ <img src="https://track.nabridhwan.workers.dev/?image=true&theme=cyberpunk" />
+</p>
+
+<p align='center'>
+<sub>Image generated from `track.nabilridhwan.com`.<br/>Refresh the page to see it change!<br/>Built by <a href='https://github.com/nabilridhwan/track'>me</a>. You can deploy in on your own too~~</sub>
+</p>
 
 <!-- 
 
