@@ -4,14 +4,14 @@
 Pursuing a BSc in Computer Science at <a href='https://www.smu.edu.sg/'>Singapore Management University</a>
 </p>
 
-<h3 align='center'>I'm currently listening to...</h3>
+<h5 align='center'>I'm currently listening to...</h5>
 
 <p align='center'>
  <img src="https://track.nabridhwan.workers.dev/?image=true&theme=cyberpunk" />
 </p>
 
 <p align='center'>
-<sub>Image generated from `track.nabilridhwan.com`.<br/>Refresh the page to see it change!<br/>Built by <a href='https://github.com/nabilridhwan/track'>me</a>. You can deploy in on your own too~~</sub>
+<sub>Image generated from <a href='track.nabilridhwan.com'>here</a>.<br/>Refresh the page to see it change!<br/>Built by <a href='https://github.com/nabilridhwan/track'>me</a>. You can deploy in on your own too~~</sub>
 </p>
 
 <!-- 
